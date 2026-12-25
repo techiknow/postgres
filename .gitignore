@@ -32,6 +32,9 @@ win32ver.rc
 lib*dll.def
 lib*.pc
 
+.DS_Store
+*.ignore*
+
 # Local excludes in root directory
 /GNUmakefile
 /config.cache
@@ -43,3 +46,12 @@ lib*.pc
 /Release/
 /tmp_install/
 /portlock/
+
+# Environment & deployment secrets
+.env
+.env.*
+!.env.example
+!.env.test
+/initdb/*.sql
+/initdb/*.sh
+

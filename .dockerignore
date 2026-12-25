@@ -1,0 +1,31 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Git & VCS
+.git
+.github
+.gitignore
+.gitattributes
+.git-blame-ignore-revs
+
+# Documentation & editor artifacts
+*.md
+doc/
+.DS_Store
+.dir-locals.el
+.editorconfig
+
+# Local build outputs
+GNUmakefile
+config.cache
+config.log
+config.status
+tmp_install/
+portlock/
+autom4te.cache/
+*.o
+*.a
+*.so
+*.so.*
