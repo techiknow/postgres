@@ -12,7 +12,6 @@
 
 # Documentation & editor artifacts
 *.md
-doc/
 .DS_Store
 .dir-locals.el
 .editorconfig
